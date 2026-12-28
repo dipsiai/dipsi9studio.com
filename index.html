@@ -107,4 +107,6 @@ const oku=()=>{try{return localStorage.getItem('dil')}catch{return null}};
 let dil=oku()||(navigator.language.startsWith('tr')?'tr':'en');
 const yaz=()=>{document.documentElement.lang=dil;T.forEach(e=>e.textContent=e.dataset[dil]);I.forEach(e=>e.src=dil==='tr'?e.dataset.trSrc:e.dataset.enSrc);d.textContent=dil==='tr'?'English':'Türkçe';d.lang=dil==='tr'?'en':'tr'};
 d.onclick=()=>{dil=dil==='tr'?'en':'tr';try{localStorage.setItem('dil',dil)}catch{}yaz()};yaz();
-}</script></body></html>
+}</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "226444f5524a48b0b74034a94c790560"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
