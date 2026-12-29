@@ -26,7 +26,11 @@ nav a,nav button{display:inline-flex;align-items:center;min-height:44px;padding:
 nav button{margin-left:auto;font:inherit;color:var(--krem);background:#16283acc;border:2px solid var(--buz);border-radius:14px;cursor:pointer}nav a:first-child{margin-left:-14px}
 .ad{position:relative;z-index:2;margin-top:clamp(28px,9svh,100px);max-width:600px}
 h1{font-size:clamp(76px,11.5vw,158px);line-height:.84;letter-spacing:-.02em;text-shadow:0.068em 0.000em var(--ink),0.063em 0.026em var(--ink),0.048em 0.048em var(--ink),0.026em 0.063em var(--ink),0.000em 0.068em var(--ink),-0.026em 0.063em var(--ink),-0.048em 0.048em var(--ink),-0.063em 0.026em var(--ink),-0.068em 0.000em var(--ink),-0.063em -0.026em var(--ink),-0.048em -0.048em var(--ink),-0.026em -0.063em var(--ink),-0.000em -0.068em var(--ink),0.026em -0.063em var(--ink),0.048em -0.048em var(--ink),0.063em -0.026em var(--ink);filter:drop-shadow(0 9px 0 #0a1420)}h1 b{display:block;color:var(--sari);font-weight:800}
-.ad p{margin:26px 0 0;font:800 clamp(24px,2.6vw,34px)/1.15 Baloo,sans-serif;color:var(--krem);text-shadow:0.140em 0.000em var(--ink),0.129em 0.054em var(--ink),0.099em 0.099em var(--ink),0.054em 0.129em var(--ink),0.000em 0.140em var(--ink),-0.054em 0.129em var(--ink),-0.099em 0.099em var(--ink),-0.129em 0.054em var(--ink),-0.140em 0.000em var(--ink),-0.129em -0.054em var(--ink),-0.099em -0.099em var(--ink),-0.054em -0.129em var(--ink),-0.000em -0.140em var(--ink),0.054em -0.129em var(--ink),0.099em -0.099em var(--ink),0.129em -0.054em var(--ink)}
+.gizli{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%)}
+.soz{font:800 48px/1 Baloo,sans-serif;fill:var(--krem);stroke:var(--ink);stroke-width:13;stroke-linejoin:round;paint-order:stroke}
+html[lang=tr] #canta,html:not([lang=tr]) #araba{display:none}
+.dar .raf{display:none}
+.motor{animation:motor .28s ease-in-out infinite alternate}@keyframes motor{to{transform:translateY(-1.6px)}}
 .vinc{transform-box:view-box;animation:salla 5s ease-in-out infinite alternate}
 .yuz{animation:yuz 7s ease-in-out infinite alternate}
 @keyframes salla{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}@keyframes yuz{from{transform:translateX(-14px)}to{transform:translate(18px,6px)}}
@@ -74,13 +78,16 @@ footer{background:#1b2738;padding-block:clamp(56px,7vw,96px) 36px}footer .ic{dis
 <g fill="#fff" opacity=".9"><path d="M905 505a34 34 0 0 1 62-18 44 44 0 0 1 80 14 24 24 0 0 1 6 48H912a22 22 0 0 1-7-44Z"/><path d="M1422 420a26 26 0 0 1 48-13 34 34 0 0 1 62 11 19 19 0 0 1 5 37H1428a18 18 0 0 1-6-35Z"/></g>
 <g fill="#6fa6c4" opacity=".75"><path d="M960 560h70v200h-70zM1040 610h56v150h-56zM1392 540h64v220h-64zM1466 600h84v160h-84zM820 640h60v120h-60z"/></g>
 <path d="M-20 742Q300 660 760 716T1620 690V880H-20Z" fill="#7DBB6A" stroke="#16283a" stroke-width="5"/>
+<path id="sirt2" d="M-20 668Q300 586 760 642T1620 616" fill="none"/><path id="sirt" d="M-20 732Q300 650 760 706T1620 680" fill="none"/>
+<text class="soz"><textPath id="soz2" href="#sirt2" startOffset="180"></textPath></text><text class="soz"><textPath id="soz1" href="#sirt" startOffset="180">Carefully made games and</textPath></text>
+<g id="yuk" transform="translate(800 712)"><g id="araba" stroke="#16283a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><g class="motor"><g class="raf"><path d="M50-66V-73M80-66V-73" fill="none"/><path d="M47-81H72a10 10 0 0 1 17-5l-8 5v5l8 5a10 10 0 0 1-17-5H47a5 5 0 0 1 0-5Z" fill="#dfe9f0" stroke-width="4"/></g><path d="M5-15V-33Q5-42 15-43L29-45Q38-66 52-66H77Q89-66 97-45L112-42Q122-40 122-29V-15Z" fill="#EF6F5E"/><path d="M41-45Q47-57 55-57H60V-45ZM69-45V-57H76Q83-57 88-45Z" fill="#bfe9f7" stroke-width="4"/><path d="M121-33h-7v8h8Z" fill="#ffc93c" stroke-width="3.5"/></g><g fill="#2B2B3A"><circle cx="32" cy="-13" r="12"/><circle cx="95" cy="-13" r="12"/></g><g fill="#fff8e6" stroke="none"><circle cx="32" cy="-13" r="5"/><circle cx="95" cy="-13" r="5"/></g></g><g id="canta" stroke="#16283a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M22-48V-70a6 6 0 0 1 12 0V-48Z" fill="#ffc93c"/><path d="M76-48V-60a13 13 0 0 1-5-19h6v9h10v-9h6a13 13 0 0 1-5 19V-48Z" fill="#dfe9f0" stroke-width="4"/><path d="M40-50V-59Q40-65 46-65H62Q68-65 68-59V-50" fill="none" stroke-width="7"/><path d="M4-2V-42Q4-50 12-50H96Q104-50 104-42V-2Z" fill="#EF6F5E"/><path d="M4-30H104" fill="none"/><path d="M46-36H62V-23H46Z" fill="#ffc93c" stroke-width="4"/></g></g>
 <g transform="translate(1235 737) scale(4.4)"><use href="#kat" x="0" y="0" style="color:#8FD0C0;--a:#FFF3C4;--b:#FFF3C4"/><use href="#kat" x="-2" y="-17.5" style="color:#F7D36B;--a:#FFF3C4;--b:#5B6B8C"/><use href="#kat" x="1" y="-35" style="color:#EF8E7D;--a:#FFF3C4;--b:#FFF3C4"/><use href="#kat" x="-1" y="-52.5" style="color:#B9A3E3;--a:#5B6B8C;--b:#FFF3C4"/><use href="#kat" x="0" y="-70" style="color:#F7D36B;--a:#FFF3C4;--b:#FFF3C4"/></g>
 <g transform="translate(1235 -560)"><g class="vinc"><path d="M0 0V750" stroke="#8fb3c9" stroke-width="6"/><g transform="translate(0 829) scale(4.4)"><use href="#kat" x="0" y="0" style="color:#EF8E7D;--a:#5B6B8C;--b:#5B6B8C"/></g><circle cy="750" r="11" fill="#F5B83D" stroke="#2B2B3A" stroke-width="6"/></g></g>
 <path d="M-20 778Q200 766 420 778T860 778T1300 778T1740 778V880H-20Z" fill="#1d8490" stroke="#fff" stroke-width="7"/>
 <g class="yuz"><g transform="translate(1000 822) scale(1.55) translate(-53 -54)"><g stroke="#16283A" stroke-linejoin="round" stroke-linecap="round"><path d="M38,54 Q30,49 24,40 Q28,54 24,68 Q30,59 38,54 Z" fill="#E8823F" stroke-width="2.6"/><path d="M46,45 Q48,34 58,34 Q64,38 67,44 Z" fill="#E8823F" stroke-width="2.6"/><path d="M82,55 C78,39 58,38 42,48 Q37,51 35,54 Q37,57 42,60 C58,70 78,69 82,55 Z" fill="#93A64C" stroke-width="2.6"/><path d="M80,58 C74,67 58,67 44,60 C56,62 70,62 80,58 Z" fill="#F6ECB6" stroke="none"/><g fill="#D6453C" stroke="none"><circle cx="50" cy="49" r="1.4"/><circle cx="57" cy="46" r="1.4"/><circle cx="63" cy="49" r="1.4"/></g><path d="M62,58 Q59,66 53,63 Q57,59 62,58 Z" fill="#E8823F" stroke-width="2.2"/><circle cx="72" cy="51" r="4.6" fill="#fff" stroke-width="2.2"/><circle cx="73.2" cy="51" r="2.3" fill="#16283A" stroke="none"/></g></g></g><g fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="3"><circle cx="1068" cy="806" r="7"/><circle cx="1084" cy="822" r="4"/></g>
 </svg>
 <div class="ic"><nav aria-label="Site"><a href="#gulp" data-tr="Oyunlar">Games</a><a href="#araclar" data-tr="Araçlar">Tools</a><a href="#iletisim" data-tr="İletişim">Contact</a><button type="button" id="dil" lang="tr">Türkçe</button></nav>
-<div class="ad"><h1>Dipsi9 <b>Studio</b></h1><p data-tr="Özenle yapılmış küçük oyunlar ve araçlar">Small games and tools, made with care</p></div></div>
+<div class="ad"><h1>Dipsi9 <b>Studio</b></h1><p class="gizli" data-tr="Özenle yapılmış oyunlar ve araçlar">Carefully made games and tools</p></div></div>
 </header>
 <main><section class="oyun su" id="gulp"><div class="ic"><div class="yazi"><h2 data-tr="Gulp &amp; Grow">Gulp &amp; Grow</h2><p class="ozet" data-tr="Minik bir larva olarak başla, yiyerek büyü, gölden denize uzanan göçü tamamla.">Start as a tiny larva, eat to grow, and finish the migration from lake to sea.</p><ul><li data-tr="Beş tabiat: göl, dere, akarsu, deniz ve okyanus">Five habitats: lake, stream, river, sea and ocean</li><li data-tr="Sazlıkta saklan, akıntıyı kullan, atılıp kaç">Hide in the reeds, ride the current, dash away</li><li data-tr="Her gün üç yeni görev">Three new quests every day</li></ul>
 <a class="dugme" href="https://play.google.com/store/apps/details?id=com.dipsi9.gulpandgrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg><span data-tr="Google Play’den indir">Get it on Google Play</span></a>
@@ -103,10 +110,20 @@ footer{background:#1b2738;padding-block:clamp(56px,7vw,96px) 36px}footer .ic{dis
 <script>{
 const T=[...document.querySelectorAll('[data-tr]')],I=[...document.querySelectorAll('[data-tr-src]')],d=document.getElementById('dil');
 T.forEach(e=>e.dataset.en=e.textContent);I.forEach(e=>e.dataset.enSrc=e.getAttribute('src'));
+const $=i=>document.getElementById(i),SOZ={en:['Carefully made','games and'],tr:['Özenle yapılmış','oyunlar ve']},SON=1140;
+const uz=(p,x)=>{let a=0,b=p.getTotalLength();for(let i=0;i<24;i++){const m=(a+b)/2;p.getPointAtLength(m).x<x?a=m:b=m}return a};
+const diz=()=>{const m=$('sahne').getScreenCTM().inverse(),x=m.a*(document.querySelector('.ad').getBoundingClientRect().left+8)+m.e,p=$('sirt'),A=$('soz1'),B=$('soz2'),[a,b]=SOZ[dil],g=dil==='tr'?126:108,yer=SON-x,koy=(e,t)=>{e.textContent=t;return t?e.getComputedTextLength():0};
+let boy=48;const ayar=()=>[A,B].forEach(e=>e.parentNode.style.fontSize=boy+'px');ayar();
+let n=koy(A,a+' '+b),k=(yer-g-18)/n,kg=1;koy(B,'');
+if(k<.8){const u=koy(B,a);n=koy(A,b);kg=.78;k=Math.min((yer-g*kg-18)/n,yer/u)}
+if(k<1){boy*=k;n*=k;ayar()}$('sahne').classList.toggle('dar',kg<1);
+const bas=uz(p,x);A.setAttribute('startOffset',bas);B.setAttribute('startOffset',uz($('sirt2'),x));
+const s=bas+n+18,q=p.getPointAtLength(s),w=p.getPointAtLength(s+g*kg);
+$('yuk').setAttribute('transform',`translate(${q.x} ${q.y+7}) rotate(${Math.atan2(w.y-q.y,w.x-q.x)*180/Math.PI}) scale(${kg})`)};
 const oku=()=>{try{return localStorage.getItem('dil')}catch{return null}};
 let dil=oku()||(navigator.language.startsWith('tr')?'tr':'en');
-const yaz=()=>{document.documentElement.lang=dil;T.forEach(e=>e.textContent=e.dataset[dil]);I.forEach(e=>e.src=dil==='tr'?e.dataset.trSrc:e.dataset.enSrc);d.textContent=dil==='tr'?'English':'Türkçe';d.lang=dil==='tr'?'en':'tr'};
-d.onclick=()=>{dil=dil==='tr'?'en':'tr';try{localStorage.setItem('dil',dil)}catch{}yaz()};yaz();
+const yaz=()=>{document.documentElement.lang=dil;T.forEach(e=>e.textContent=e.dataset[dil]);I.forEach(e=>e.src=dil==='tr'?e.dataset.trSrc:e.dataset.enSrc);d.textContent=dil==='tr'?'English':'Türkçe';d.lang=dil==='tr'?'en':'tr';diz()};
+d.onclick=()=>{dil=dil==='tr'?'en':'tr';try{localStorage.setItem('dil',dil)}catch{}yaz()};yaz();addEventListener('resize',diz);document.fonts&&document.fonts.ready.then(diz);
 }</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "226444f5524a48b0b74034a94c790560"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
